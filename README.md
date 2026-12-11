@@ -22,7 +22,6 @@
 </a>
 
 <br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=Sujalproject&label=PROFILE+VIEWS&color=22D3EE&style=flat-square" alt="Profile views"/>
 
 </div>
@@ -99,9 +98,7 @@ A RAG-based AI assistant built to retrieve information and generate responses us
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 </p>
 
-<p align="center">
-<strong>LLM:</strong> Llama 3.3 70B via Groq
-</p>
+<p align="center"><strong>LLM:</strong> Llama 3.3 70B via Groq</p>
 
 <p align="center">
 <a href="https://github.com/Sujalproject/Enterprise-AI-Assistant">
@@ -141,31 +138,6 @@ An autonomous multi-agent technical blog publisher built to coordinate AI-powere
 </td>
 </tr>
 </table>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sujalproject&show_icons=true&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" alt="GitHub statistics"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sujalproject&layout=compact&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E2E8F0" alt="Top programming languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Sujalproject&hide_border=true&background=0B1020&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Sujalproject/Sujalproject/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
 
 </div>
 

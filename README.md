@@ -154,8 +154,6 @@ A document-grounded assistant that routes general conversations and enterprise q
   <img src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white" alt="Explore Enterprise AI Assistant repository"/>
 </a>
 
-    </td>
-    <td width="50%" valign="top">
 
 ### ✍️ BlogSmith
 
@@ -183,7 +181,6 @@ An autonomous multi-agent technical publishing workflow that turns a topic into 
   <img src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white" alt="Explore BlogSmith repository"/>
 </a>
 
-    </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">

@@ -150,6 +150,40 @@ An autonomous multi-agent technical publishing workflow that turns a topic into 
 
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+
+### 🌉 SkillBridge
+
+An AI-powered career-readiness platform that analyzes resumes against career benchmarks or custom job descriptions, verifies skill evidence, identifies gaps, and generates personalized learning roadmaps.
+
+**What it brings together**
+- PDF/DOCX resume parsing and candidate profile extraction.
+- Career benchmark and custom job-description analysis.
+- Normalized and semantic skill matching.
+- Optional Human-in-the-Loop review to confirm, add, or remove skills.
+- Evidence-based proficiency assessment and skill-gap diagnosis.
+- LangGraph-powered roadmap generation with milestones, projects and resources.
+- Excel roadmap export.
+
+**Core stack**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/LangGraph-6D5AE6?style=flat-square" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square" alt="openpyxl"/>
+
+<br/><br/>
+
+<a href="https://github.com/Sujalproject/SkillBridge">
+  <img src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white" alt="Explore SkillBridge repository"/>
+</a>
+
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -164,6 +198,11 @@ An autonomous multi-agent technical publishing workflow that turns a topic into 
   - Uses a Map-Reduce style workflow to coordinate independent article sections.
   - Streams graph execution updates to its Editorial Studio over SSE.
   - Supports PostgreSQL checkpoint persistence with an in-memory fallback.
+
+  **SkillBridge**
+  - Supports predefined career benchmarks and custom job-description analysis.
+  - Uses optional LangGraph interrupt/resume review for candidate skill verification.
+  - Generates personalized roadmaps and styled Excel exports.
 </details>
 
 <div align="center">

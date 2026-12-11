@@ -1,160 +1,187 @@
-<!-- =====================================================
-     SUJAL KUMAR PATWA | GITHUB PROFILE README
-     Theme: Midnight Navy • Cyan • Violet
-====================================================== -->
+<!--
+  Sujal Kumar Patwa | GitHub Profile
+  Visual identity: Midnight Navy / Cyan / Violet
+  Profile repository: Sujalproject/Sujalproject
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,50:172554,100:312E81&text=Sujal%20Kumar%20Patwa&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Generative%20AI%20%7C%20LLM%20Engineering%20%7C%20Agentic%20Systems&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Sujal Kumar Patwa banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Generative+AI+Developer;Building+LLM-powered+Applications;Exploring+RAG+%26+Multi-Agent+Systems;Turning+Ideas+Into+Intelligent+Solutions" alt="Typing introduction"/>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:172554,100:312E81&text=Sujal%20Kumar%20Patwa&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Generative%20AI%20%7C%20LLM%20Engineering%20%7C%20Agentic%20Systems&descSize=16&descAlignY=59&animation=fadeIn"
+  width="100%"
+  alt="Sujal Kumar Patwa — Generative AI and Agentic Systems"
+/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/sujal-kumar-patwa-754841347/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:sujalkumarpatwa1@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/Sujalproject">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+LLM-powered+applications;Designing+retrieval-augmented+systems;Orchestrating+multi-agent+workflows;Turning+AI+ideas+into+useful+software"
+  alt="Building LLM applications, RAG systems and multi-agent workflows"
+/>
 
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=Sujalproject&label=PROFILE+VIEWS&color=22D3EE&style=flat-square" alt="Profile views"/>
+
+<a href="https://www.linkedin.com/in/sujal-kumar-patwa-754841347/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+<a href="mailto:sujalkumarpatwa1@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-Hi! I'm **Sujal Kumar Patwa**, a **B.Tech Computer Science & Engineering** student at **Bennett University, Greater Noida**, graduating in **May 2027**.
+I'm **Sujal Kumar Patwa**, a **B.Tech Computer Science & Engineering** student at **Bennett University, Greater Noida**, graduating in **May 2027**.
 
-I'm passionate about building intelligent applications with Generative AI, large language models, and modern AI frameworks.
+I enjoy building practical AI applications with large language models — from retrieval pipelines to coordinated agent workflows.
 
-- 🤖 Focused on **Generative AI, LLM applications, and RAG systems**.
-- 🧠 Exploring **multi-agent workflows and AI orchestration**.
-- ⚙️ Building AI applications with Python and modern development frameworks.
-- 🎓 B.Tech CSE | Bennett University | Class of 2027.
-- 💼 Seeking **AI / Generative AI internships and entry-level opportunities**.
+- 🤖 **Focus:** Generative AI, LLM applications, RAG systems and multi-agent workflows.
+- 🎓 **Education:** B.Tech CSE · Bennett University · May 2027.
+- 🛠️ **Approach:** Build, evaluate and improve useful AI-powered software.
+- 💼 **Goal:** AI / GenAI internships and entry-level opportunities.
 
----
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=header&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling" width="100%" alt="Cyan to violet section divider"/>
+</div>
 
-## 🧰 Tech Stack
+## 🧩 Technology Stack
 
 <div align="center">
 
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python"/>
+**Languages**
 
-### 🧠 AI / Machine Learning
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+
+**AI / LLM Engineering**
+
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-6B46C1?style=for-the-badge&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LangGraph-6D5AE6?style=for-the-badge&logoColor=white" alt="LangGraph"/>
 <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" alt="Groq"/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
 <img src="https://img.shields.io/badge/FAISS-0EA5E9?style=for-the-badge&logoColor=white" alt="FAISS"/>
 
-### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="48" alt="FastAPI"/>
+**Backend**
 
-### 🗄️ Databases
-<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" height="48" alt="PostgreSQL and MongoDB"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
 
-### 🔧 Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="48" alt="Git GitHub VS Code"/>
+**Databases**
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+
+**Tools**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+
+**A few tools from my workflow**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mongodb,git,github&perline=6" alt="Python, FastAPI, PostgreSQL, MongoDB, Git and GitHub icons"/>
 
 </div>
 
----
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=header&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling" width="100%" alt="Cyan to violet section divider"/>
+</div>
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
-<h3 align="center">🤖 Enterprise AI Assistant</h3>
+### 🤖 Enterprise AI Assistant
 
-<p align="center">
-A RAG-based AI assistant built to retrieve information and generate responses using enterprise knowledge.
-</p>
+A document-grounded assistant that routes general conversations and enterprise questions through specialized LLM and RAG workflows.
 
-<p align="center">
-<img src="https://img.shields.io/badge/RAG-0EA5E9?style=flat-square" alt="RAG"/>
-<img src="https://img.shields.io/badge/CRAG-7C3AED?style=flat-square" alt="CRAG"/>
-<img src="https://img.shields.io/badge/Self--RAG-8B5CF6?style=flat-square" alt="Self-RAG"/>
-</p>
+**What it brings together**
+- LangGraph query routing and tool execution.
+- Multi-PDF retrieval with **FAISS**.
+- **CRAG** and **Self-RAG** workflows.
+- Query rewriting and Tavily web-search fallback.
+- LangSmith workflow observability.
 
-<p align="center">
+**Core stack**
+
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-6B46C1?style=flat-square" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
+<img src="https://img.shields.io/badge/LangGraph-6D5AE6?style=flat-square" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Groq%20%7C%20Llama%203.3%2070B-F55036?style=flat-square" alt="Groq Llama 3.3 70B"/>
 <img src="https://img.shields.io/badge/FAISS-0EA5E9?style=flat-square" alt="FAISS"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-</p>
 
-<p align="center"><strong>LLM:</strong> Llama 3.3 70B via Groq</p>
+<br/><br/>
 
-<p align="center">
 <a href="https://github.com/Sujalproject/Enterprise-AI-Assistant">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Enterprise AI Assistant repository"/>
+  <img src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white" alt="Explore Enterprise AI Assistant repository"/>
 </a>
-</p>
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
-<h3 align="center">✍️ BlogSmith</h3>
+### ✍️ BlogSmith
 
-<p align="center">
-An autonomous multi-agent technical blog publisher built to coordinate AI-powered content workflows.
-</p>
+An autonomous multi-agent technical publishing workflow that turns a topic into a structured, research-backed article.
 
-<p align="center">
-<img src="https://img.shields.io/badge/Multi--Agent-7C3AED?style=flat-square" alt="Multi-Agent"/>
-<img src="https://img.shields.io/badge/LLM-0EA5E9?style=flat-square" alt="LLM"/>
-<img src="https://img.shields.io/badge/Automation-0891B2?style=flat-square" alt="Automation"/>
-</p>
+**What it brings together**
+- LangGraph routing and editorial orchestration.
+- Tavily-powered research and evidence gathering.
+- Parallel section-writing workers and reducer workflow.
+- Gemini-powered technical visual generation.
+- FastAPI Server-Sent Events for live workflow updates.
+- PostgreSQL-backed graph checkpointing.
 
-<p align="center">
-<img src="https://img.shields.io/badge/LangGraph-6B46C1?style=flat-square" alt="LangGraph"/>
+**Core stack**
+
+<img src="https://img.shields.io/badge/LangGraph-6D5AE6?style=flat-square" alt="LangGraph"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-</p>
 
-<p align="center">
+<br/><br/>
+
 <a href="https://github.com/Sujalproject/BlogSmith">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="BlogSmith repository"/>
+  <img src="https://img.shields.io/badge/Explore%20Repository-172554?style=for-the-badge&logo=github&logoColor=white" alt="Explore BlogSmith repository"/>
 </a>
-</p>
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
-</div>
+<details>
+  <summary><strong>🔍 More about the engineering behind these projects</strong></summary>
 
----
+  **Enterprise AI Assistant**
+  - Separates conversational requests from document-grounded questions.
+  - Uses retrieval evaluation and corrective steps before answer generation.
+  - Includes multi-thread conversations and LangSmith tracing.
 
-## 🎯 Current Interests
+  **BlogSmith**
+  - Uses a Map-Reduce style workflow to coordinate independent article sections.
+  - Streams graph execution updates to its Editorial Studio over SSE.
+  - Supports PostgreSQL checkpoint persistence with an in-memory fallback.
+</details>
 
 <div align="center">
-
-| Area | Focus |
-|:---:|:---|
-| 🤖 Generative AI | LLM-powered applications |
-| 🔍 Retrieval | RAG systems |
-| 🧠 Agentic AI | Multi-agent workflows |
-| ⚙️ Backend | FastAPI and AI application development |
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=header&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling" width="100%" alt="Cyan to violet section divider"/>
 </div>
+
+## 🎯 Currently Focusing On
+
+- Building reliable **LLM-powered applications**.
+- Designing and improving **RAG and retrieval workflows**.
+- Orchestrating **multi-agent systems** with LangGraph.
+- Developing clean backend services and APIs with FastAPI.
+
+## 💼 Open To
+
+**AI Engineer Internships · Generative AI Internships · Entry-Level AI / LLM Engineering Roles**
+
+I'm interested in opportunities where I can contribute to practical AI products, learn from experienced engineers, and strengthen my software engineering skills.
 
 ---
 
@@ -162,22 +189,17 @@ An autonomous multi-agent technical blog publisher built to coordinate AI-powere
 
 <div align="center">
 
-I'm always happy to connect with developers, AI enthusiasts, and teams working on meaningful AI applications.
-
 <a href="https://www.linkedin.com/in/sujal-kumar-patwa-754841347/">
-<img src="https://img.shields.io/badge/LinkedIn-Sujal%20Kumar%20Patwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Sujal%20Kumar%20Patwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Sujal Kumar Patwa on LinkedIn"/>
 </a>
 <a href="mailto:sujalkumarpatwa1@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/Sujalproject">
-<img src="https://img.shields.io/badge/GitHub-Sujalproject-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Email-sujalkumarpatwa1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sujal Kumar Patwa"/>
 </a>
 
 <br/><br/>
 
-### ✨ Thanks for visiting my profile!
+**Thanks for stopping by. Let's build something useful with AI.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172554,100:312E81&height=120&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0B1020,50:172554,100:312E81" width="100%" alt="Matching navy, cyan and violet footer wave"/>
 
 </div>

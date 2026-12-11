@@ -47,40 +47,75 @@ I enjoy building practical AI applications with large language models — from r
   <img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=header&color=0:22D3EE,50:6366F1,100:A78BFA&animation=twinkling" width="100%" alt="Cyan to violet section divider"/>
 </div>
 
-## 🧩 Technology Stack
+## 🧩 Technical Skills
 
 <div align="center">
 
-**Languages**
+**Programming Languages**
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 
-**AI / LLM Engineering**
+**AI / Generative AI**
+
+<img src="https://img.shields.io/badge/LLMs-172554?style=for-the-badge&logoColor=white" alt="Large Language Models"/>
+<img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge" alt="Retrieval Augmented Generation"/>
+<img src="https://img.shields.io/badge/CRAG-6366F1?style=for-the-badge" alt="Corrective RAG"/>
+<img src="https://img.shields.io/badge/Self--RAG-7C3AED?style=for-the-badge" alt="Self-RAG"/>
+<img src="https://img.shields.io/badge/AI%20Agents-6D5AE6?style=for-the-badge" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Agentic%20Workflows-4F46E5?style=for-the-badge" alt="Agentic Workflows"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-0E7490?style=for-the-badge" alt="Prompt Engineering"/>
+<img src="https://img.shields.io/badge/LLM%20Fine--Tuning-7C3AED?style=for-the-badge" alt="LLM Fine-Tuning"/>
+<img src="https://img.shields.io/badge/Tool%20Calling-2563EB?style=for-the-badge" alt="Tool Calling"/>
+<img src="https://img.shields.io/badge/MCP-334155?style=for-the-badge" alt="Model Context Protocol"/>
+<img src="https://img.shields.io/badge/LLM%20Guardrails-0F766E?style=for-the-badge" alt="LLM Guardrails"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Sentence%20Transformers-0EA5E9?style=for-the-badge" alt="Sentence Transformers"/>
+<img src="https://img.shields.io/badge/Semantic%20Search-0891B2?style=for-the-badge" alt="Semantic Search"/>
+<img src="https://img.shields.io/badge/Query%20Rewriting-4F46E5?style=for-the-badge" alt="Query Rewriting"/>
+<img src="https://img.shields.io/badge/Reranking-6D28D9?style=for-the-badge" alt="Reranking"/>
+
+**Machine Learning & Deep Learning**
+
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+<img src="https://img.shields.io/badge/CNNs-6D5AE6?style=for-the-badge" alt="Convolutional Neural Networks"/>
+<img src="https://img.shields.io/badge/Feature%20Engineering-0F766E?style=for-the-badge" alt="Feature Engineering"/>
+<img src="https://img.shields.io/badge/Model%20Evaluation-2563EB?style=for-the-badge" alt="Model Evaluation"/>
+
+**Frameworks & Backend**
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-6D5AE6?style=for-the-badge&logoColor=white" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" alt="Groq"/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
-<img src="https://img.shields.io/badge/FAISS-0EA5E9?style=for-the-badge&logoColor=white" alt="FAISS"/>
-
-**Backend**
-
+<img src="https://img.shields.io/badge/LangGraph-6D5AE6?style=for-the-badge" alt="LangGraph"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Uvicorn-4051B5?style=for-the-badge" alt="Uvicorn"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" alt="SQLAlchemy"/>
+<img src="https://img.shields.io/badge/REST%20APIs-0E7490?style=for-the-badge" alt="REST APIs"/>
 
-**Databases**
+**Vector Search & Databases**
 
+<img src="https://img.shields.io/badge/FAISS-0EA5E9?style=for-the-badge" alt="FAISS"/>
+<img src="https://img.shields.io/badge/Pinecone-0B7285?style=for-the-badge" alt="Pinecone"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 
-**Tools**
+**APIs & Developer Tools**
 
+<img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" alt="Groq API"/>
+<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/Tavily-172554?style=for-the-badge" alt="Tavily"/>
+<img src="https://img.shields.io/badge/PyMuPDF-0F766E?style=for-the-badge" alt="PyMuPDF"/>
+<img src="https://img.shields.io/badge/PyPDF-7C3AED?style=for-the-badge" alt="PyPDF"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
-
-**A few tools from my workflow**
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mongodb,git,github&perline=6" alt="Python, FastAPI, PostgreSQL, MongoDB, Git and GitHub icons"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/LangSmith-6D5AE6?style=for-the-badge" alt="LangSmith"/>
 
 </div>
 
